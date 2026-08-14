@@ -20,7 +20,7 @@ def add_two_numbers(num_one, num_two):
     return num_one + num_two
 
 
-def greetings(name='Peter'):
+def greetings(name='Susan'):
     """Returns a greeting message."""
     return f"{name}, welcome to Python for Everyone!"
 
