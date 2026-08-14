@@ -14,18 +14,18 @@ students_col = db["students"]
 # C - CREATE (Insert Documents)
 # Insert single document
 single_student = {
-    "name": "Asabeneh",
-    "country": "Finland",
-    "city": "Helsinki",
-    "age": 250,
+    "name": "Susan",
+    "country": "Kenya",
+    "city": "Nairobi",
+    "age": 20,
 }
 students_col.insert_one(single_student)
 
 # Insert multiple documents using insert_many()
 multiple_students = [
-    {"name": "David", "country": "UK", "city": "London", "age": 34},
-    {"name": "John", "country": "Sweden", "city": "Stockholm", "age": 28},
-    {"name": "Sami", "country": "Finland", "city": "Helsinki", "age": 25},
+    {"name": "Claude", "country": "Burundi", "city": "Bujumbura", "age": 26},
+    {"name": "Laika", "country": "Cameroon", "city": "Yaounde", "age": 24},
+    {"name": "Sera", "country": "Kenya", "city": "Nairobi", "age": 22},
 ]
 students_col.insert_many(multiple_students)
 print("--- Initial Insertion Complete ---")
@@ -47,18 +47,18 @@ print("\nStudents sorted by age (Descending):")
 for student in students_col.find().sort("age", -1):
     print(student)
 # U - UPDATE (Modify Documents)
-# Correct Asabeneh's age using $set
-update_query = {"name": "Asabeneh"}
+# Correct Susan's age using $set
+update_query = {"name": "Susan"}
 new_values = {"$set": {"age": 38}}
 students_col.update_one(update_query, new_values)
 
-print("\nAfter updating Asabeneh's age:")
-print(students_col.find_one({"name": "Asabeneh"}))
+print("\nAfter updating Susan's age:")
+print(students_col.find_one({"name": "Susan"}))
 
 # D - DELETE (Remove Documents)
 # Delete a single document
-students_col.delete_one({"name": "John"})
-print("\nJohn has been deleted.")
+students_col.delete_one({"name": "Laika"})
+print("\nLaika has been deleted.")
 
 # Drop collection cleanup (optional)
 # students_col.drop()

@@ -11,7 +11,7 @@ from collections import Counter
 
 class Person:
     """Base class representing a person."""
-    def __init__(self, firstname='Asabeneh', lastname='Yetayeh', age=250, country='Finland', city='Helsinki'):
+    def __init__(self, firstname='Susan', lastname='Nduta', age=20, country='Kenya', city='Nduta'):
         self.firstname = firstname
         self.lastname = lastname
         self.age = age
@@ -20,7 +20,7 @@ class Person:
         self.skills = []
 
     def person_info(self):
-        return f'{self.firstname} {self.lastname} is {self.age} years old. He lives in {self.city}, {self.country}.'
+        return f'{self.firstname} {self.lastname} is {self.age} years old. She lives in {self.city}, {self.country}.'
 
     def add_skill(self, skill):
         self.skills.append(skill)
@@ -28,7 +28,7 @@ class Person:
 
 class Student(Person):
     """Inherited class with overridden person_info method."""
-    def __init__(self, firstname='Asabeneh', lastname='Yetayeh', age=250, country='Finland', city='Helsinki', gender='male'):
+    def __init__(self, firstname='Susan', lastname='Nduta', age=20, country='Kenya', city='Nairobi', gender='female'):
         self.gender = gender
         super().__init__(firstname, lastname, age, country, city)
 

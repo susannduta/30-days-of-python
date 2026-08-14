@@ -52,8 +52,8 @@ power_tuples = [(i, 1, i, i**2, i**3, i**4, i**5) for i in range(11)]
 
 
 # 4. Flatten nested tuples of countries to list of formatted lists
-# Output format: [['FINLAND', 'FIN', 'HELSINKI'], ...]
-countries_ex4 = [[('Finland', 'Helsinki')], [('Sweden', 'Stockholm')], [('Norway', 'Oslo')]]
+
+countries_ex4 = [[('Kenya', 'Nairobi')], [('Burundi', 'Bujumbura')], [('Cameroon', 'Yaounde')]]
 formatted_countries = [
     [country.upper(), country[:3].upper(), city.upper()]
     for sublist in countries_ex4
@@ -62,7 +62,6 @@ formatted_countries = [
 
 
 # 5. Change list of nested tuples to a list of dictionaries
-# Output format: [{'country': 'FINLAND', 'city': 'HELSINKI'}, ...]
 country_dicts = [
     {'country': country.upper(), 'city': city.upper()}
     for sublist in countries_ex4
@@ -71,8 +70,8 @@ country_dicts = [
 
 
 # 6. Concatenate nested name tuples to full name strings
-# Output format: ['Asabeneh Yetayeh', 'David Smith', ...]
-names_ex6 = [[('Asabeneh', 'Yetayeh')], [('David', 'Smith')], [('Donald', 'Trump')], [('Bill', 'Gates')]]
+# Output format: ['Susan Nduta', 'Laika ', ...]
+names_ex6 = [[('Susan', 'Nduta')], [('Laika', 'Karekezi')], [('Claude', 'Ntaharagwe')], [('Serah', 'Wangui')]]
 full_names = [
     f"{first} {last}"
     for sublist in names_ex6
