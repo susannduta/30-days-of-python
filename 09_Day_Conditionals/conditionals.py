@@ -143,10 +143,10 @@ else:
 
 person = {
     "first_name": "Susan",
-    "last_name": "Nduts",
+    "last_name": "Nduta",
     "age": 20,
     "country": "Kenya",
-    "is_married": True,
+    "is_married": False,
     "skills": ["Python", "React", "Node", "MongoDB", "SQL"],
     "address": {
         "street": "Roysambu",
@@ -174,24 +174,24 @@ skills = set(person.get("skills", []))
 if skills.issuperset({"JavaScript", "React"}) and not (
     {"Node", "Python", "MongoDB"} & skills
 ):
-    print("He is a front end developer.")
+    print("She is a front end developer.")
 elif {"Node", "Python", "MongoDB"}.issubset(skills):
-    print("He is a backend developer.")
+    print("She  is a backend developer.")
 elif {"React", "Node", "MongoDB"}.issubset(skills):
-    print("He is a fullstack developer.")
+    print("She  is a fullstack developer.")
 else:
     print("Unknown title.")
 
 # Check marital status and country
-if person.get("is_married") and person.get("country") == "Finland":
+if person.get("is_married") and person.get("country") == "Kenya":
     print(
         f'{person["first_name"]} {person["last_name"]} '
-        f'lives in Finland. He is married.'
+        f'lives in Kenya. She  is married.'
     )
 else:
     print(
         f'{person["first_name"]} {person["last_name"]} '
-        f'does not meet the Finland and married conditions.'
+        f'does not meet the Kenya and married conditions.'
     )
 
 
