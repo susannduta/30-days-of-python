@@ -4,8 +4,8 @@ print("Empty dictionary:", empty_dict)
 
 # Dictionary with values
 student = {
-    "first_name": "Alex",
-    "last_name": "Mwangi",
+    "first_name": "Susan",
+    "last_name": "Nduta",
     "age": 21,
     "country": "Kenya",
     "is_married": False,
@@ -18,15 +18,11 @@ student = {
 
 print("Student:", student)
 
-# ============================================================
 # DICTIONARY LENGTH
-# ============================================================
 
 print("Number of key-value pairs:", len(student))
 
-# ============================================================
 # ACCESSING DICTIONARY ITEMS
-# ============================================================
 
 print("First name:", student["first_name"])
 print("Country:", student["country"])
@@ -38,18 +34,14 @@ print("City:", student["address"]["city"])
 print("Phone:", student.get("phone"))
 print("Age:", student.get("age"))
 
-# ============================================================
 # ADDING ITEMS TO A DICTIONARY
-# ============================================================
 
 student["university"] = "University Student"
-student["email"] = "alex@example.com"
+student["email"] = "susannduta@gmail.com"
 
 print("After adding items:", student)
 
-# ============================================================
 # MODIFYING ITEMS
-# ============================================================
 
 student["age"] = 22
 student["country"] = "Kenya"
@@ -57,16 +49,12 @@ student["skills"].append("Excel")
 
 print("After modifying the student:", student)
 
-# ============================================================
 # CHECKING KEYS
-# ============================================================
 
 print("Is 'age' a key?", "age" in student)
 print("Is 'phone' a key?", "phone" in student)
 
-# ============================================================
 # REMOVING KEY-VALUE PAIRS
-# ============================================================
 
 # pop() removes an item using its key
 removed_email = student.pop("email")
@@ -84,9 +72,7 @@ del student["university"]
 
 print("After removing items:", student)
 
-# ============================================================
 # DICTIONARY ITEMS
-# ============================================================
 
 print("Dictionary items:")
 print(student.items())
@@ -95,9 +81,7 @@ print(student.items())
 student_items = list(student.items())
 print("Items as a list:", student_items)
 
-# ============================================================
 # CLEARING A DICTIONARY
-# ============================================================
 
 temporary_dict = {
     "name": "Temporary",
@@ -107,9 +91,7 @@ temporary_dict = {
 temporary_dict.clear()
 print("Cleared dictionary:", temporary_dict)
 
-# ============================================================
 # COPYING A DICTIONARY
-# ============================================================
 
 student_copy = student.copy()
 print("Copied dictionary:", student_copy)
@@ -120,27 +102,21 @@ student_copy["age"] = 25
 print("Original student age:", student["age"])
 print("Copied student age:", student_copy["age"])
 
-# ============================================================
 # GETTING DICTIONARY KEYS
-# ============================================================
 
 keys = student.keys()
 
 print("Dictionary keys:", keys)
 print("Keys as a list:", list(keys))
 
-# ============================================================
 # GETTING DICTIONARY VALUES
-# ============================================================
 
 values = student.values()
 
 print("Dictionary values:", values)
 print("Values as a list:", list(values))
 
-# ============================================================
 # EXERCISES: DAY 8
-# ============================================================
 
 # 1. Create an empty dictionary called dog
 dog = {}
